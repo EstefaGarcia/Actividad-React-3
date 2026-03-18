@@ -14,206 +14,60 @@ import WindowWidthExample from "../layout/hooks/WindowWidthExample";
 import FetchExample from "../layout/hooks/FetchExample";
 import { UseOnlineStatus } from "../layout/hooks/UseOnlineStatus";
 
-
 export const Hooks = () => {
   return (
-    <Box sx={{ p: 4 }}>
+    <Box sx={{ p: 4, background: "#fff5f7", minHeight: "100vh" }}>
+      
       {/* Título */}
       <Typography
         variant="h4"
         sx={{
           mb: 5,
           fontWeight: "bold",
-          color: "#00e5ff",
+          color: "#d81b60",
           textAlign: "center"
         }}
       >
-        Ejemplos de React Hooks
+        💄 Funcionalidades Interactivas de la Tienda
       </Typography>
 
       {/* GRID DE CARDS */}
 
       <Grid container spacing={4}>
 
-        {/* Counter */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#fffdfd",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <CounterExample />
-            </CardContent>
-          </Card>
-        </Grid>
+        {[ 
+          <CounterExample />,
+          <ColorExample />,
+          <ClockExample />,
+          <UserPersistExample />,
+          <ToggleExample />,
+          <InputExample />,
+          <WindowWidthExample />,
+          <FetchExample />,
+          <UseOnlineStatus />
+        ].map((Component, index) => (
 
-        {/* Color */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <ColorExample />
-            </CardContent>
-          </Card>
-        </Grid>
+          <Grid item xs={12} md={6} lg={4} key={index}>
+            <Card
+              sx={{
+                p: 2,
+                borderRadius: 4,
+                backgroundColor: "#ffffff",
+                transition: "0.3s",
+                border: "1px solid #f8bbd0",
+                "&:hover": {
+                  transform: "scale(1.04)",
+                  boxShadow: "0 10px 25px rgba(216,27,96,0.3)"
+                }
+              }}
+            >
+              <CardContent>
+                {Component}
+              </CardContent>
+            </Card>
+          </Grid>
 
-        {/* Clock */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <ClockExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-        {/* User Persist */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#fffefe",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <UserPersistExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-        {/* Toggle */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <ToggleExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-        {/* Input */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <InputExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-        {/* Window width */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <WindowWidthExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-        {/* Fetch */}
-        <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#fff8f8",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <FetchExample />
-            </CardContent>
-          </Card>
-        </Grid>
-
-
-         <Grid item xs={12} md={6} lg={4}>
-          <Card
-            sx={{
-              p: 2,
-              borderRadius: 3,
-              backgroundColor: "#ffffff",
-              transition: "0.3s",
-              "&:hover": {
-                transform: "scale(1.03)",
-                boxShadow: "0 0 20px #00e5ff"
-              }
-            }}
-          >
-            <CardContent>
-              <UseOnlineStatus/>
-            </CardContent>
-          </Card>
-        </Grid>
+        ))}
 
       </Grid>
 

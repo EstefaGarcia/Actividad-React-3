@@ -16,50 +16,50 @@ export const Offers = () => {
   const ofertas = [
     {
       id: 101,
-      nombre: "Audífonos Sony WH",
-      precio: 220000,
-      descuento: 160000,
-      imagen: "/products/audifonosSony.jpg",
-      descripcion: "Sonido premium con cancelación de ruido.",
+      nombre: "Labial Matte Deluxe",
+      precio: 70000,
+      descuento: 49000,
+      imagen: "/products/labial.png",
+      descripcion: "Color intenso y larga duración.",
       rating: 5
     },
     {
       id: 102,
-      nombre: "Mouse Gamer RGB",
-      precio: 85000,
-      descuento: 59000,
-      imagen: "products/Mouse Gamer RGB.jpg",
-      descripcion: "Alta precisión para gaming.",
+      nombre: "Base Líquida HD",
+      precio: 98000,
+      descuento: 69000,
+      imagen: "/products/base.jpg",
+      descripcion: "Cobertura perfecta con acabado natural.",
       rating: 4
     },
     {
       id: 103,
-      nombre: "Teclado Mecánico Pro",
-      precio: 240000,
-      descuento: 179000,
-      imagen: "/products/Teclado Mecánico.jpg",
-      descripcion: "Switches mecánicos ultra rápidos.",
-      rating: 4
+      nombre: "Paleta de Sombras Glam",
+      precio: 140000,
+      descuento: 99000,
+      imagen: "/products/sombras.jpg",
+      descripcion: "Colores vibrantes para looks profesionales.",
+      rating: 5
     },
     {
       id: 104,
-      nombre: "Smartwatch Deportivo",
-      precio: 320000,
-      descuento: 240000,
-      imagen: "/products/Monitor 24'' Full HD.jpg",
-      descripcion: "Controla tu salud y actividad.",
+      nombre: "Kit de Brochas Profesional",
+      precio: 160000,
+      descuento: 120000,
+      imagen: "/products/brochas.jpg",
+      descripcion: "Brochas suaves ideales para maquillaje completo.",
       rating: 4
     }
   ];
 
   return (
 
-    <section className="py-5 bg-light">
+    <section className="py-5" style={{background:"#fff5f7"}}>
 
       <div className="container">
 
         <h2 className="text-center mb-5">
-          🔥 Ofertas especiales
+          💄 Ofertas de belleza
         </h2>
 
         <div className="row g-4">
@@ -135,7 +135,7 @@ export const Offers = () => {
                         <del>${producto.precio.toLocaleString()}</del>
                       </p>
 
-                      <h5 className="text-primary">
+                      <h5 className="text-danger">
                         ${producto.descuento.toLocaleString()}
                       </h5>
 
@@ -143,7 +143,7 @@ export const Offers = () => {
                         className="btn btn-danger w-100 mt-2"
                         onClick={() => agregarCarrito(producto)}
                       >
-                        🛒 Comprar oferta
+                        🛍️ Comprar oferta
                       </button>
 
                     </div>

@@ -19,24 +19,25 @@ import SearchIcon from "@mui/icons-material/Search";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 import AccountCircleIcon from "@mui/icons-material/AccountCircle";
 import FavoriteIcon from "@mui/icons-material/Favorite";
-import AdbTwoToneIcon from "@mui/icons-material/AdbTwoTone";
+import FaceRetouchingNaturalIcon from "@mui/icons-material/FaceRetouchingNatural";
 
 import HomeIcon from "@mui/icons-material/Home";
 import InventoryIcon from "@mui/icons-material/Inventory";
 import LocalOfferIcon from "@mui/icons-material/LocalOffer";
 
-export const  Header = () => {
-  const { agregarFavorito, agregarCarrito } = useContext(ShopContext);
-    const { carrito, favoritos } = useContext(ShopContext);
+export const Header = () => {
+
+  const { carrito, favoritos } = useContext(ShopContext);
+
   return (
-    <AppBar position="fixed">
+    <AppBar position="fixed" sx={{ backgroundColor: "#d81b60" }}>
       <Toolbar sx={{ display: "flex", justifyContent: "space-between" }}>
 
         {/* Logo */}
         <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-          <AdbTwoToneIcon />
+          <FaceRetouchingNaturalIcon />
           <Typography variant="h6">
-            TechStore
+            BeautyStore
           </Typography>
         </Box>
 
@@ -76,7 +77,7 @@ export const  Header = () => {
                 }}
               >
                 <InventoryIcon fontSize="small" />
-                Artículos
+                Maquillaje
               </Box>
             )}
           </NavLink>
@@ -95,22 +96,21 @@ export const  Header = () => {
                 }}
               >
                 <LocalOfferIcon fontSize="small" />
-                Ofertas
+                Promociones
               </Box>
             )}
           </NavLink>
 
           <NavLink
-              to="/hooks"
-              className={({ isActive }) =>
-                isActive
-                  ? "btn btn-primary me-2"
-                  : "btn btn-outline-light me-2"
-              }
-            >
-              Hooks
+            to="/hooks"
+            className={({ isActive }) =>
+              isActive
+                ? "btn btn-light me-2"
+                : "btn btn-outline-light me-2"
+            }
+          >
+            Hooks
           </NavLink>
-
 
           <NavLink to="/favorites" style={{ textDecoration: "none" }}>
             {({ isActive }) => (
@@ -148,7 +148,7 @@ export const  Header = () => {
         >
           <SearchIcon />
           <InputBase
-            placeholder="Buscar..."
+            placeholder="Buscar maquillaje..."
             sx={{ ml: 1, color: "white", width: "100%" }}
           />
         </Box>
@@ -157,7 +157,7 @@ export const  Header = () => {
         <Box sx={{ display: "flex", gap: 2 }}>
 
           <NavLink to="/mybuys">
-            <IconButton color="white">
+            <IconButton sx={{ color: "white" }}>
               <Badge badgeContent={carrito.length} color="error">
                 <ShoppingCartIcon />
               </Badge>
@@ -165,7 +165,7 @@ export const  Header = () => {
           </NavLink>
 
           <NavLink to="/myaccount">
-            <IconButton color="white">
+            <IconButton sx={{ color: "white" }}>
               <AccountCircleIcon />
             </IconButton>
           </NavLink>

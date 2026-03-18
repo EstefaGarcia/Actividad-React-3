@@ -45,9 +45,9 @@ export const Myaccount = () => {
   const enviarFormulario = () => {
 
     if (modoRegistro) {
-      alert("Usuario registrado correctamente");
+      alert("Cuenta creada correctamente 💄");
     } else {
-      alert("Inicio de sesión correcto");
+      alert("Bienvenida de nuevo ✨");
     }
 
   };
@@ -68,7 +68,7 @@ export const Myaccount = () => {
 
                 <h3 className="text-center mb-4">
 
-                  {modoRegistro ? "Crear cuenta" : "Iniciar sesión"}
+                  {modoRegistro ? "Crear cuenta BeautyStore" : "Iniciar sesión"}
 
                 </h3>
 
@@ -144,7 +144,7 @@ export const Myaccount = () => {
 
                   </div>
 
-                  <button className="btn btn-primary w-100">
+                  <button className="btn btn-danger w-100">
 
                     {modoRegistro ? "Registrarse" : "Iniciar sesión"}
 

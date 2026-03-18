@@ -1,85 +1,103 @@
-# 🛒 ReactShop - Tienda Online
+# 💄 BeautyStore - Tienda Online de Maquillaje
 
 ## 📌 Descripción
 
-ReactShop es una aplicación web de comercio electrónico desarrollada con **React** y **Bootstrap**, que permite a los usuarios explorar productos tecnológicos, agregarlos a favoritos, añadirlos al carrito de compras y gestionar sus compras de manera sencilla.
+**BeautyStore** es una aplicación web de comercio electrónico desarrollada con **React** y **Bootstrap**, que permite a los usuarios explorar productos de maquillaje, guardarlos en favoritos, agregarlos al carrito de compras y gestionar sus compras de manera sencilla.
 
-La aplicación está diseñada para simular una tienda online moderna, con una interfaz clara, componentes reutilizables y gestión de estado mediante **Context API**.
+La aplicación simula el funcionamiento de una **tienda online de cosméticos**, utilizando **componentes reutilizables**, **Context API para el manejo de estado global** y una interfaz **responsive** adaptable a diferentes dispositivos.
+
+El sistema permite gestionar dinámicamente la **cantidad de productos en el carrito**, actualizando automáticamente el **subtotal de cada producto y el total de la compra**.
 
 ---
 
-## 🚀 Características principales
+# 🚀 Características principales
 
-* 📦 Visualización de productos destacados
+* 💄 Visualización de productos de maquillaje
 * ❤️ Sistema de **productos favoritos**
 * 🛒 **Carrito de compras dinámico**
-* 🔢 Contador automático de productos en carrito y favoritos
-* 💰 Cálculo automático del **total del carrito**
-* ⭐ Sistema de **valoraciones (rating)** de productos
-* 🔖 Visualización de **descuentos en porcentaje**
-* 📱 Diseño **responsive** adaptable a diferentes dispositivos
-* ⚛️ Gestión global del estado mediante **Context API**
+* ➕➖ Control para **aumentar o disminuir la cantidad de productos**
+* 💰 **Cálculo automático del subtotal por producto**
+* 💵 **Actualización automática del total del carrito**
+* 🔢 Contador de productos en carrito y favoritos
+* ⭐ Sistema de **valoración (rating)** de productos
+* 🔖 Visualización de **descuentos en productos**
+* 📱 Diseño **responsive**
+* ⚛️ Manejo de estado global mediante **Context API**
 
 ---
 
-## 🖥️ Interfaz gráfica
+# 🖥️ Interfaz gráfica
 
-La aplicación cuenta con varias secciones principales:
+La aplicación cuenta con diferentes secciones que permiten simular el funcionamiento de una tienda online de maquillaje.
 
-### Landing Page
+## 🏠 Landing Page
 
-Página principal que muestra:
+Página principal donde se presentan:
 
 * Hero de bienvenida
 * Productos destacados
-* Secciones informativas
-* Llamado a la acción para explorar productos
-
-### Productos
-
-Listado de artículos donde el usuario puede:
-
-* Ver información del producto
-* Añadir productos al carrito
-* Guardar productos en favoritos
-
-### Favoritos
-
-Sección donde el usuario puede visualizar los productos que ha marcado como favoritos.
-
-### Carrito de Compras
-
-Permite:
-
-* Visualizar los productos agregados
-* Eliminar productos
-* Ver el total de la compra
-* Gestionar los artículos seleccionados
-
-### Mi Cuenta
-
-Formulario para:
-
-* Iniciar sesión
-* Registrarse
-* Validación de datos mediante un **custom hook**
+* Información sobre la tienda
+* Acceso rápido al catálogo de maquillaje
 
 ---
 
-## 🏗️ Arquitectura del Proyecto
+## 💄 Productos
 
-El proyecto sigue una estructura modular basada en componentes reutilizables.
+En esta sección el usuario puede:
+
+* Visualizar productos de maquillaje
+* Ver precios y descuentos
+* Añadir productos al carrito
+* Guardar productos en favoritos
+
+---
+
+## ❤️ Favoritos
+
+Sección donde el usuario puede visualizar los productos de maquillaje que ha marcado como favoritos.
+
+También permite **eliminar productos de la lista de favoritos**.
+
+---
+
+## 🛒 Carrito de Compras
+
+El carrito permite:
+
+* Visualizar los productos agregados
+* Aumentar o disminuir la cantidad de productos
+* Eliminar productos del carrito
+* Ver el **precio unitario de cada producto**
+* Ver el **subtotal por producto**
+* Visualizar el **total de la compra actualizado automáticamente**
+
+---
+
+## 👤 Mi Cuenta
+
+Sección que incluye:
+
+* Formulario de **inicio de sesión**
+* Registro de usuario
+* Validación de datos utilizando un **custom hook**
+
+---
+
+# 🏗️ Arquitectura del Proyecto
+
+El proyecto utiliza una estructura modular basada en **componentes reutilizables**, facilitando el mantenimiento y la escalabilidad.
 
 ```plaintext
 src
 │
 ├── components
 │   ├── layout
+        ├── Content.jsx
 │   │   ├── Header.jsx
 │   │   └── Footer.jsx
 │   │
 │   └── pages
-│       ├── Content.jsx
+│      
 │       ├── Favorites.jsx
 │       ├── Mybuys.jsx
 │       └── MyAccount.jsx
@@ -96,27 +114,29 @@ src
 └── App.jsx
 ```
 
-### Tecnologías utilizadas
+---
 
-* React
-* Bootstrap
-* Material UI Icons
-* Context API
-* JavaScript (ES6)
+# 🧰 Tecnologías utilizadas
+
+* ⚛️ React
+* 🎨 Bootstrap
+* 🧩 Material UI Icons
+* 🌐 Context API
+* 📜 JavaScript (ES6)
 
 ---
 
-## 👨‍💻 Datos importantes del Autor
+# 👨‍💻 Datos importantes del autor
 
-**Nombre:** Yonier Viveros
-**Proyecto:** ReactShop - Tienda Online
+**Nombre:** Estefanía Echeverry
+**Proyecto:** BeautyStore - Tienda Online de Maquillaje
 **Tecnologías:** React, Bootstrap, JavaScript
 **Año:** 2026
 
-Este proyecto fue desarrollado como práctica para el aprendizaje de desarrollo frontend con React, enfocándose en la creación de interfaces dinámicas y manejo de estado global.
+Este proyecto fue desarrollado como práctica para el aprendizaje de **desarrollo frontend con React**, enfocándose en la creación de interfaces dinámicas, manejo de estado global y organización modular del código.
 
 ---
 
-## 📄 Licencia
+# 📄 Licencia
 
 Proyecto desarrollado con fines educativos.

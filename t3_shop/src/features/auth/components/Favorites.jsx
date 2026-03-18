@@ -4,7 +4,6 @@ import FavoriteIcon from "@mui/icons-material/Favorite";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 
 export const Favorites = () => {
-  
 
   const { favoritos, quitarFavorito, agregarCarrito } = useContext(ShopContext);
 
@@ -13,16 +12,16 @@ export const Favorites = () => {
 
       <div className="container">
 
-        <h2 className="text-center mb-5">
-          ❤️ Tus productos favoritos
+        <h2 className="text-center mb-5 text-white" >
+          💄 Tus productos favoritos
         </h2>
 
         {favoritos.length === 0 ? (
 
-          <div className="text-center">
-            <h5>No tienes productos en favoritos</h5>
-            <p className="text-muted">
-              Explora nuestros artículos y agrega los que más te gusten.
+          <div className="text-center  text-white">
+            <h5>No tienes productos guardados</h5>
+            <p className="  text-white">
+              Explora nuestro catálogo de maquillaje y guarda los que más te gusten.
             </p>
           </div>
 
@@ -34,11 +33,12 @@ export const Favorites = () => {
 
               <div key={producto.id} className="col-md-6 col-lg-3">
 
-                <div className="card h-100 shadow-sm">
+                <div className="card h-100 shadow-sm border-0">
 
                   <img
                     src={producto.imagen}
                     className="card-img-top"
+                    style={{ height: "220px", objectFit: "cover" }}
                     alt={producto.nombre}
                   />
 
@@ -50,7 +50,7 @@ export const Favorites = () => {
                       {producto.descripcion}
                     </p>
 
-                    <h5 className="text-primary mb-3">
+                    <h5 className="text-danger mb-3">
                       ${producto.precio.toLocaleString()}
                     </h5>
 
@@ -58,7 +58,7 @@ export const Favorites = () => {
 
                       {/* agregar carrito */}
                       <button
-                        className="btn btn-primary w-100"
+                        className="btn btn-danger w-100"
                         onClick={() => agregarCarrito(producto)}
                       >
                         <ShoppingCartIcon fontSize="small" /> Comprar

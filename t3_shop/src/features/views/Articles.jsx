@@ -11,94 +11,112 @@ export const Articles = () => {
   const articulos = [
     {
       id: 1,
-      nombre: "Audífonos Bluetooth Sony",
-      precio: 160000,
-      descuento: 130000,
-      imagen: "/products/audifonosSony.jpg",
-      descripcion: "Sonido de alta calidad y batería de larga duración.",
-      rating: 4
-    },
-    {
-      id: 2,
-      nombre: "Mouse Gamer RGB",
-      precio: 85000,
-      descuento: 69000,
-      imagen: "products/Mouse Gamer RGB.jpg",
-      descripcion: "Alta precisión y luces RGB personalizables.",
+      nombre: "Labial Matte Profesional",
+      precio: 65000,
+      descuento: 49000,
+      imagen: "/products/labial.png",
+      descripcion: "Color intenso y acabado mate de larga duración.",
       rating: 5
     },
     {
-      id: 3,
-      nombre: "Teclado Mecánico Gamer",
-      precio: 210000,
-      descuento: 179000,
-      imagen: "/products/Teclado Mecánico.jpg",
-      descripcion: "Switches mecánicos para mayor velocidad.",
+      id: 2,
+      nombre: "Base Líquida HD",
+      precio: 95000,
+      descuento: 78000,
+      imagen: "/products/base.jpg",
+      descripcion: "Cobertura uniforme con efecto natural.",
       rating: 4
     },
     {
+      id: 3,
+      nombre: "Paleta de Sombras Glam",
+      precio: 120000,
+      descuento: 98000,
+      imagen: "/products/sombras.jpg",
+      descripcion: "Colores vibrantes para looks profesionales.",
+      rating: 5
+    },
+    {
       id: 4,
-      nombre: "Monitor 24'' Full HD",
-      precio: 720000,
-      descuento: 650000,
-      imagen: "/products/Monitor 24'' Full HD.jpg",
-      descripcion: "Pantalla ideal para gaming y trabajo.",
+      nombre: "Máscara de Pestañas Volumen",
+      precio: 70000,
+      descuento: 55000,
+      imagen: "/products/mascara-pestanas.jpg",
+      descripcion: "Volumen y definición desde la primera aplicación.",
       rating: 4
     },
     {
       id: 5,
-      nombre: "Silla Gamer Ergonómica",
-      precio: 950000,
-      descuento: 820000,
-      imagen: "/products/Silla Gamer Ergonómica.jpg",
-      descripcion: "Comodidad y soporte para largas sesiones.",
+      nombre: "Set de Brochas Profesional",
+      precio: 150000,
+      descuento: 120000,
+      imagen: "/products/brochas.jpg",
+      descripcion: "Brochas suaves ideales para maquillaje completo.",
       rating: 5
     },
     {
       id: 6,
-      nombre: "Webcam HD 1080p",
-      precio: 120000,
-      descuento: 98000,
-      imagen: "/products/Webcam HD 1080p.jpg",
-      descripcion: "Perfecta para videollamadas y streaming.",
+      nombre: "Iluminador Glow",
+      precio: 80000,
+      descuento: 65000,
+      imagen: "/products/Iluminador.jpg",
+      descripcion: "Resalta tu rostro con brillo natural.",
       rating: 4
     },
     {
       id: 7,
-      nombre: "Parlante Bluetooth JBL",
-      precio: 180000,
-      descuento: 150000,
-      imagen: "/products/Parlante Bluetooth JBL.jpg",
-      descripcion: "Sonido potente y portátil.",
+      nombre: "Delineador Líquido Waterproof",
+      precio: 60000,
+      descuento: 47000,
+      imagen: "/products/delineador.jpg",
+      descripcion: "Trazos precisos y resistentes al agua.",
       rating: 4
     },
     {
       id: 8,
-      nombre: "Disco SSD 1TB",
-      precio: 350000,
-      descuento: 299000,
-      imagen: "/products/Disco SSD 1TB.jpg",
-      descripcion: "Mayor velocidad para tu computador.",
+      nombre: "Polvo Compacto Matte",
+      precio: 85000,
+      descuento: 69000,
+      imagen: "/products/polvo-compacto.jpg",
+      descripcion: "Controla el brillo y fija el maquillaje.",
       rating: 5
     },
     {
       id: 9,
-      nombre: "Laptop Gamer RTX",
-      precio: 5200000,
-      descuento: 4700000,
-      imagen: "/products/Laptop Gamer RTX.jpg",
-      descripcion: "Potencia extrema para juegos y trabajo.",
+      nombre: "Kit Skincare Facial",
+      precio: 210000,
+      descuento: 179000,
+      imagen: "/products/skincare-kit.jpg",
+      descripcion: "Rutina completa para una piel radiante.",
       rating: 5
     },
     {
       id: 10,
-      nombre: "Smartwatch Deportivo",
-      precio: 280000,
-      descuento: 240000,
-      imagen: "/products/Smartwatch Deportivo.jpg",
-      descripcion: "Controla tu salud y actividad diaria.",
+      nombre: "Rubor Profesional",
+      precio: 75000,
+      descuento: 62000,
+      imagen: "/products/rubor.jpg",
+      descripcion: "Color natural que resalta tus mejillas.",
       rating: 4
-    }
+    },
+    {
+  id: 11,
+  nombre: "Rubor Compacto Natural",
+  precio: 75000,
+  descuento: 59000,
+  imagen: "/products/rubor-compacto.jpg",
+  descripcion: "Aporta color natural a tus mejillas con acabado suave y luminoso.",
+  rating: 4
+},
+{
+  id: 12,
+  nombre: "Spray Fijador de Maquillaje",
+  precio: 72000,
+  descuento: 58000,
+  imagen: "/products/fijador-maquillaje.jpg",
+  descripcion: "Mantiene tu maquillaje intacto durante todo el día.",
+  rating: 5
+}
   ];
 
   return (
@@ -106,8 +124,8 @@ export const Articles = () => {
 
       <div className="container">
 
-        <h2 className="text-center mb-5">
-          Todos nuestros artículos
+        <h2 className="text-center mb-5 text-white">
+          💄 Todos nuestros productos de belleza
         </h2>
 
         <div className="row g-4">
@@ -170,7 +188,7 @@ export const Articles = () => {
                       {articulo.descripcion}
                     </p>
 
-                    {/* rating dinámico */}
+                    {/* rating */}
                     <div className="text-warning mb-2">
                       {"⭐".repeat(articulo.rating)}
                       {"☆".repeat(5 - articulo.rating)}
@@ -182,15 +200,15 @@ export const Articles = () => {
                         <del>${articulo.precio.toLocaleString()}</del>
                       </p>
 
-                      <h5 className="text-primary">
+                      <h5 className="text-danger">
                         ${articulo.descuento.toLocaleString()}
                       </h5>
 
                       <button
-                        className="btn btn-primary w-100 mt-2"
+                        className="btn btn-danger w-100 mt-2"
                         onClick={() => agregarCarrito(articulo)}
                       >
-                        🛒 Añadir al carrito
+                        🛍️ Añadir al carrito
                       </button>
 
                     </div>

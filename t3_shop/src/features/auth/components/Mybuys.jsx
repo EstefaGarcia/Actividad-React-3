@@ -7,9 +7,11 @@ import FavoriteBorderIcon from "@mui/icons-material/FavoriteBorder";
 
 export const Mybuys = () => {
 
+  
   const {
     carrito,
     quitarCarrito,
+    agregarCarrito,
     agregarFavorito,
     quitarFavorito,
     favoritos,
@@ -21,16 +23,16 @@ export const Mybuys = () => {
 
       <div className="container">
 
-        <h2 className="text-center mb-5">
-          🛒 Tu carrito
+        <h2 className="text-center mb-5  text-white">
+          🛍️ Tu carrito de belleza
         </h2>
 
         {carrito.length === 0 ? (
 
-          <div className="text-center">
+          <div className="text-center  text-white">
             <h5>Tu carrito está vacío</h5>
-            <p className="text-muted">
-              Agrega algunos productos para comenzar tu compra.
+            <p className=" text-white">
+              Agrega tus productos de maquillaje favoritos para comenzar tu compra.
             </p>
           </div>
 
@@ -41,11 +43,15 @@ export const Mybuys = () => {
 
               {carrito.map((producto) => {
 
+                
+
                 const esFavorito = favoritos.some(f => f.id === producto.id);
 
-                const descuento = producto.descuento
+                const precio = producto.descuento
                   ? producto.descuento
                   : producto.precio;
+
+                const subtotal = precio * producto.cantidad;
 
                 const porcentaje = producto.descuento
                   ? Math.round(((producto.precio - producto.descuento) / producto.precio) * 100)
@@ -61,14 +67,12 @@ export const Mybuys = () => {
 
                       <div className="position-relative">
 
-                        {/* descuento */}
                         {porcentaje > 0 && (
                           <span className="badge bg-danger position-absolute m-2">
                             -{porcentaje}%
                           </span>
                         )}
 
-                        {/* botón favorito */}
                         <button
                           onClick={() =>
                             esFavorito
@@ -104,11 +108,15 @@ export const Mybuys = () => {
                           {producto.descripcion}
                         </p>
 
-                        {/* rating */}
                         <div className="text-warning mb-2">
                           {"⭐".repeat(rating)}
                           {"☆".repeat(5 - rating)}
                         </div>
+
+                        {/* cantidad */}
+                        <p className="fw-bold">
+                          Cantidad: {producto.cantidad}
+                        </p>
 
                         <div className="mt-auto">
 
@@ -118,20 +126,49 @@ export const Mybuys = () => {
                             </p>
                           )}
 
-                          <h5 className="text-primary mb-3">
-                            ${descuento.toLocaleString()}
+                          <h5 className="text-danger">
+                           ${(precio * producto.cantidad).toLocaleString()}
                           </h5>
 
-                          <div className="d-flex gap-2">
+                          <p className="text-muted">
+                           ${precio.toLocaleString()} c/u
+                          </p>
+
+                          {/* subtotal */}
+                          <p className="fw-bold">
+                           Subtotal: ${subtotal.toLocaleString()}
+                          </p>
+
+                          {/* botones cantidad */}
+                          <div className="d-flex gap-2 mb-2">
 
                             <button
-                              className="btn btn-outline-dark w-100"
+                              className="btn btn-outline-secondary"
                               onClick={() => quitarCarrito(producto.id)}
                             >
-                              <DeleteIcon fontSize="small" /> Eliminar
+                              -
+                            </button>
+
+                            <span className="px-2 fw-bold">
+                              {producto.cantidad}
+                            </span>
+
+                            <button
+                              className="btn btn-outline-secondary"
+                              onClick={() => agregarCarrito(producto)}
+                            >
+                              +
                             </button>
 
                           </div>
+
+                          {/* eliminar */}
+                          <button
+                            className="btn btn-outline-danger w-100"
+                            onClick={() => quitarCarrito(producto.id)}
+                          >
+                            <DeleteIcon fontSize="small" /> Eliminar
+                          </button>
 
                         </div>
 
@@ -147,17 +184,17 @@ export const Mybuys = () => {
 
             </div>
 
-            {/* RESUMEN DEL CARRITO */}
+            {/* RESUMEN */}
             <div className="mt-5 p-4 bg-light rounded">
 
               <div className="d-flex justify-content-between align-items-center">
 
                 <h4>
-                  Total del carrito
+                  Total de tu compra
                 </h4>
 
                 <h3 className="text-success">
-                   ${totalCarrito.toLocaleString()}
+                  ${totalCarrito.toLocaleString()}
                 </h3>
 
               </div>
